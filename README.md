@@ -8,57 +8,9 @@ The projects were developed to strengthen my practical skills in handling real-w
 
 ---
 
-## 🚀 Projects Included
+## 🚀 Simple Data Analyst And Machine Learning Understanding
 
-### 📁 Task 1 – Data Analysis & Preprocessing
-
-#### 🧹 Data Cleaning & Analysis
-- Data cleaning and preprocessing
-- Handling missing values
-- Identifying and removing inconsistencies
-- Data transformation
-- Exploratory analysis
-
-**Files:**
-- `dirty_kaggle_dataset.csv`
-- `Cleaned_dataset.csv`
-- `Data_clean.ipynb`
-
-#### 💬 Sentiment Analysis – NLP
-Performed sentiment analysis using Natural Language Processing techniques.
-
-**Files:**
-- `Sentimental_Analysis.ipynb`
-- `test.csv`
-
-#### 📈 Statistical Analysis
-Performed exploratory and statistical analysis on retail sales data.
-
-**Files:**
-- `EDA.ipynb`
-- `retail_sales_dataset.csv`
-
----
-
-### 📁 Task 2 – Analysis & Prediction
-
-#### 📱 Google Play Store Analysis
-Analyzed Android application data to identify patterns and insights related to apps, ratings, categories, reviews, and other attributes.
-
-**Files:**
-- `Android_App_Market.ipynb`
-- `googleplaystore.csv`
-
-#### 🏠 House Price Prediction
-Built a machine learning model to predict house prices using relevant features from a housing dataset.
-
-**Files:**
-- `House_Prices_.ipynb`
-- `house_price_regression_dataset.csv`
-
----
-
-### 📁 Additional Data Analysis Projects
+### 📁  Data Analysis Projects
 
 This section contains additional projects and datasets related to data analysis and customer analytics.
 
@@ -87,61 +39,29 @@ Performed customer segmentation analysis to identify groups of customers with si
 - **Pandas**
 - **NumPy**
 - **Matplotlib**
-- **Seaborn**
-- **Scikit-learn**
 - **Jupyter Notebook**
-- **Natural Language Processing**
 - **Statistical Analysis**
-- **Data Visualization**
+
 
 ---
 
-## 📌 Key Skills Demonstrated
+## 📌 Skillfied Certificate
 
-✔ Data Cleaning & Preprocessing  
-✔ Exploratory Data Analysis (EDA)  
-✔ Data Visualization  
-✔ Statistical Analysis  
-✔ Sentiment Analysis  
-✔ Natural Language Processing  
-✔ Feature Engineering  
-✔ Machine Learning  
-✔ Regression Analysis  
-✔ Customer Segmentation  
-✔ Business & Marketing Analytics  
-✔ Working with Real-World Datasets  
-
+[Skillfied Certificate .pdf](https://github.com/user-attachments/files/36112704/Skillfied.Certificate.pdf)
+ 
 ---
 
 ## 📂 Repository Structure
 
 ```text
 DataAnalystMachineLearning/
+
 │
 ├── Task 1/
-│   ├── DataCleaningAnalysis/
-│   │   ├── Cleaned_dataset.csv
-│   │   ├── Data_clean.ipynb
-│   │   └── dirty_kaggle_dataset.csv
-│   │
-│   ├── SentimentalNLP/
-│   │   ├── Sentimental_Analysis.ipynb
-│   │   └── test.csv
-│   │
-│   └── StatisticAnalysis/
-│       ├── EDA.ipynb
-│       └── retail_sales_dataset.csv
-│
-├── Task 2/
-│   ├── Analysis/
-│   │   ├── Android_App_Market.ipynb
-│   │   └── googleplaystore.csv
-│   │
-│   └── Prediction/
-│       ├── House_Prices_.ipynb
-│       └── house_price_regression_dataset.csv
-│
-└── Additional Projects/
+│   │── Bank_Marketing_inspection_test.ipynb
+│   │──  Bank_Marketing_inspection_test_solved.ipynb
+│  
+└── Task 2/
     ├── CustomerSegment.ipynb
     ├── CustomerSegment.ipynb.pdf
     ├── bankmarketing.csv
